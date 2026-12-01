@@ -1,0 +1,1 @@
+Upload index.html, resources.js, covers/ and pdfs/ to the existing GitHub repository root. Commit changes. Existing Pages settings and URL remain unchanged. Historical postcards are labeled; replace with current versions when available. External Drive link permissions must be checked. All files are public on GitHub Pages.
